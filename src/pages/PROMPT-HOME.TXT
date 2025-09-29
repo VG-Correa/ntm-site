@@ -1,0 +1,147 @@
+INSTRUÇÕES PARA GERAR A PÁGINA HOME — NTM (Núcleo de Treinamento Mirim)
+Objetivo: criar a página Home visualmente completa, responsiva, acessível e com todo o **texto pronto** em pt-BR. Não especifique bibliotecas — foque em estrutura visual, comportamentos e copy. O NTM tem **apenas um curso**
+
+1) METADADOS DA PÁGINA (SEO / social)
+- PageTitle: "NTM — Núcleo de Treinamento Mirim"
+- Meta description: "Aulas presenciais para crianças de 6 a 13 anos focadas em segurança, cidadania e trabalho em equipe. Instrutores qualificados e método prático."
+- Open Graph title: mesmo que PageTitle.
+- Open Graph description: mesma que meta description.
+- Og:image alt text: "Crianças em atividade prática do curso Bombeiro Mirim no NTM."
+
+2) LAYOUT GERAL / TOM
+- Tom textual: acolhedor, confiante, direto (você conversa com pais/responsáveis).
+- Paleta sugerida: tons verdes dominantes para confiança, amarelo-acento para CTAs, fundo claro.
+- Tipografia: títulos amigáveis e legíveis, corpo de texto claro; espaçamento generoso.
+- Acessibilidade: H1 único; imagens com alt; todas as ações possíveis por teclado; contraste AA.
+- Comportamento IA: quando preciso gerar textos dinâmicos (ex.: datas ou nomes de instrutores), a IA deve usar o mesmo tom e conservar brevidade — textos finais devem ser curtos e claros.
+
+3) ESTRUTURA DA HOME (ordem e textos prontos)
+
+--- HERO (topo, full-bleed)
+- H1 (único): "Aprender é uma aventura — venha ser um Bombeiro!"
+- Subtítulo (p): "Aulas presenciais para crianças de 6 a 13 anos que ensinam segurança, cidadania e trabalho em equipe — e com atividades práticas."
+- Primary CTA (botão): "Quero me inscrever"
+- Secondary CTA (link/ghost): "Saiba mais sobre o curso"
+- Microcopy (pequeno): "Próxima turma: sábados, 08:00 — vagas limitadas."
+
+Comportamento visual/UX:
+- Hero com imagem de crianças em atividade (lazy-load), leve parallax no background e CTA com micro-animação de pulso.
+- CTA primário em destaque com cor de ação; ao focar, mostrar outline visível.
+
+--- SEÇÃO: Sobre o NTM (breve)
+- Título da seção: "Quem somos"
+- Texto: "O NTM é um espaço de aprendizado prático para crianças. Nosso objetivo é ensinar noções de segurança, responsabilidade e trabalho em equipe por meio de atividades vivenciais e dinamicas educativos."
+- 3 cards rápidos (Missão / Visão / Valores)
+  - Missão: "Formar crianças seguras, responsáveis e colaborativas."
+  - Visão: "Ser referência em educação prática para infância na nossa região."
+  - Valores: "Segurança · Respeito · Comunidade · Aprender Brincando"
+
+Comportamento:
+- Cards com leve elevação e hover para indicar interatividade (se clicáveis, abrem mais info).
+
+--- SEÇÃO: O Curso (único)
+- Título: "Curso: Bombeiro Mirim"
+- Subtítulo curto: "Tudo o que seu filho precisa para começar com segurança."
+- Texto descritivo (parágrafo):
+  "O curso 'Bombeiro Mirim' ensina conceitos básicos de prevenção, primeiros socorros e trabalho em equipe de maneira lúdica. Atividades práticas e jogos garantem aprendizado ativo e seguro."
+- Destaques em bullet points:
+  - "Faixa etária: 6 a 13 anos"
+  - "Duração: 2h30 por aula — aulas semanais aos sábados"
+  - "Vagas por turma: 20"
+  - "Valor: R$200 / mês" (valor definido por variável)
+- CTA dentro da seção: "Inscrever meu filho" (leva ao formulário de inscrição / modal)
+
+Comportamento:
+- Mostrar um Card grande com a informação do curso (imagem, ícone idade, badge 'vagas limitadas' se vagas < 5).
+- Ao clicar em "Inscrever meu filho" abrir modal com resumo do curso + botão para formulário — modal com foco inicial, fechar com ESC, overlay clicável.
+
+--- SEÇÃO: Cronograma resumido (visual fácil)
+- Título: "Como é a aula"
+- Linha do tempo / etapas (3 colunas ou passos):
+  1. "Boas-vindas e Hino Nacional"
+  2. "Instrução teórica e Atividade prática"
+  3. "Roda de conversa e devolutiva"
+- Microcopy: "Tudo isso com instrutores experientes e material seguro."
+
+Comportamento:
+- Timeline interativa: hover em cada passo mostra breve descrição; em mobile, carrossel horizontal.
+
+--- SEÇÃO: Instrutor (destacar 1)
+- Título: "Nossos instrutores"
+ - Descrição básica do perfil dos instrutores: Profissionais formados nas áreas de segurança e saúde.
+
+Comportamento:
+- Card expansível / modal com bio completa e certificações ao clicar.
+
+--- SEÇÃO: Depoimentos (3)
+- Título: "O que os responsáveis dizem"
+- Testemunhos (curtos) — autor entre parênteses:
+  1. "Meu filho ganhou confiança e aprendeu a cuidar dos outros. Recomendo 100%." (Mariana, mãe)
+  2. "Atividades seguras e muito bem planejadas — vi evolução no comportamento." (Carlos, pai)
+  3. "Equipe atenciosa e ambiente muito acolhedor." (Fernanda, mãe)
+
+Comportamento:
+- Carrossel automático lento; pausar ao hover; navegação por setas e por pontos (bullets).
+
+--- SEÇÃO: FAQ RÁPIDO (3 perguntas)
+- Título: "Dúvidas frequentes"
+- Q1: "Qual a idade ideal?" — A: "6 a 13 anos — ajustamos atividades por faixa etária."
+- Q2: "Como faço matrícula?" — A: "Clique em 'Quero me inscrever', preencha o formulário e confirme a vaga."
+- Q3: "Há transporte incluso?" — A: "Não. Informações sobre transporte são tratadas diretamente com os responsáveis."
+
+Comportamento:
+- Acordeão acessível (roles, aria-expanded) para cada pergunta.
+
+--- SEÇÃO: Rodapé com CTA final
+- Texto curto: "Pronto para começar?"
+- CTA primário: "Inscrever meu filho"
+- Informações de contato (micro - com variáveis):
+  - Endereço: "Rua Exemplo, 123 — Centro"
+  - Telefone: "(99) 99999-9999"
+  - Email: "contato@ntm.org.br"
+- Copyright: "© NTM — Núcleo de Treinamento Mirim — Todos os direitos reservados."
+
+4) FORMULÁRIO RÁPIDO (modal ou seção curta) — textos e microcopy
+- Título do modal/form: "Inscrição - Bombeiro Mirim"
+- Campos e labels:
+  - "Nome do aluno" (obrigatório)
+  - "Data de nascimento" (obrigatório) — calcular idade automaticamente
+  - "Nome do responsável" (obrigatório)
+  - "Telefone do responsável" (obrigatório)
+  - "Email do responsável" (opcional)
+  - "Aceito os termos e condições" (checkbox obrigatório)
+- Botões:
+  - "Enviar inscrição" (primary)
+  - "Cancelar" (ghost)
+- Mensagens de validação (curtas):
+  - campo vazio: "Preencha este campo."
+  - telefone inválido: "Digite um telefone válido."
+  - menor de 6 anos ou maior de 13: "Idade fora da faixa permitida (6–13 anos)."
+- Após envio (modal de confirmação):
+  - Título: "Inscrição recebida!"
+  - Texto: "Recebemos sua pré-inscrição. Em até 48h entraremos em contato para confirmar a vaga e os dados de pagamento."
+  - Botão: "Fechar"
+
+Comportamento:
+- Validação client-side imediata; se OK, mostrar modal de confirmação; foco volta ao botão que abriu o modal ao fechar.
+
+5) MICROCOPY E DETALHES IMPORTANTES
+- Botões: verbo na primeira pessoa ("Quero me inscrever") funciona melhor.
+- Erros: mensagens curtas e orientadas para ação ("Corrija o telefone e tente novamente").
+- Imagens: sempre fornecer `alt` descritivo e `loading="lazy"`.
+- Performance: priorizar imagens do hero; demais lazy-load.
+- Responsividade: reorganizar seções em coluna única até 640px; grid duas colunas 640–1024px; três colunas acima.
+
+6) COMPORTAMENTO INTERATIVO (resumo)
+- Todos os modais: foco inicial, ESC para fechar, overlay clicável.
+- CTAs: feedback visual no clique (áudio leve opcional), estado disabled quando action não disponível.
+- Carrossel: pausa no hover, controle por teclado (setas).
+- Acordeões: toggles com aria-expanded e rotação de ícone.
+- Badges de vagas: se vagas < 5, badge vermelha com texto "Últimas vagas".
+
+7) INSTRUÇÃO PARA A IA (quando gerar variações)
+- Produza variantes curtas e longas do mesmo bloco (ex.: 1 frase para hero mobile, 2 frases para desktop).
+- Mantém consistência de voz e termos (usar sempre "Bombeiro Mirim", "responsável" em vez de "pai/mãe" quando for formal).
+- Evitar jargões técnicos; priorizar clareza para responsáveis.
+
+----- FIM DO PROMPT -----
