@@ -6,7 +6,7 @@ type TimelineSectionProps = {
 	onActive: (index: number | null) => void
 }
 
-export default function TimelineSection({ steps, activeIndex, onActive }: TimelineSectionProps) {
+export default function TimelineSection({ steps, onActive }: TimelineSectionProps) {
 	return (
 		<section aria-labelledby="how-title" className="py-24 bg-gradient-to-br from-brand-800 to-brand-900 relative">
 			{/* Padrão de fundo */}

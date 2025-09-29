@@ -3,9 +3,14 @@
 // O que o código faz: Avatar com placeholder e opções de tamanho
 // Dependências externas: react
 
-type Props = { src?: string; alt?: string; size?: 'sm' | 'md' | 'lg' }
+type Props = { 
+  src?: string; 
+  alt?: string; 
+  size?: 'sm' | 'md' | 'lg';
+  className?: string;
+}
 
-export default function Avatar({ src, alt = 'avatar', size = 'md' }: Props) {
+export default function Avatar({ src, alt = 'avatar', size = 'md'}: Props) {
   const dimension = size === 'sm' ? 32 : size === 'lg' ? 64 : 48
 
   const commonStyle: React.CSSProperties = {
